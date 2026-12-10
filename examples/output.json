@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "planned_minor": 700,
+  "allocated_minor": 300,
+  "unallocated_minor": 40,
+  "balances_minor": {
+    "m1": 200,
+    "m2": 200
+  }
+}
